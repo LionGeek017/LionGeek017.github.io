@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Cycle Day</title>
+<title>LionGeek017</title>
 <style>
   :root {
     color-scheme: light dark;
@@ -37,49 +37,63 @@
   }
   .container {
     width: 100%;
-    max-width: 480px;
-    text-align: center;
+    max-width: 900px;
   }
-  h1 {
-    font-size: 1.6rem;
+  header {
+    text-align: center;
+    margin-bottom: 40px;
+  }
+  header h1 {
+    font-size: 1.8rem;
     font-weight: 700;
     margin: 0 0 6px;
   }
-  .tagline {
+  header .tagline {
     color: var(--muted);
     font-size: 1rem;
-    line-height: 1.5;
-    margin: 0 0 28px;
+    margin: 0;
   }
-  .features {
-    text-align: left;
+  .projects {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 24px;
+  }
+  .project {
+    display: flex;
+    flex-direction: column;
+    text-align: center;
     background: var(--card);
     border: 1px solid var(--border);
     border-radius: 16px;
-    padding: 20px 24px;
-    margin-bottom: 28px;
+    padding: 28px 24px;
   }
-  .features ul {
-    margin: 0;
+  .project h2 {
+    font-size: 1.3rem;
+    font-weight: 700;
+    margin: 0 0 16px;
+  }
+  .project .features {
+    text-align: left;
+    margin: 0 0 24px;
     padding: 0;
     list-style: none;
   }
-  .features li {
+  .project .features li {
     display: flex;
     align-items: flex-start;
     gap: 10px;
-    font-size: 0.95rem;
+    font-size: 0.9rem;
     line-height: 1.5;
     padding: 8px 0;
   }
-  .features li + li {
+  .project .features li + li {
     border-top: 1px solid var(--border);
   }
-  .features .dot {
+  .project .features .dot {
     color: var(--accent);
     flex-shrink: 0;
   }
-  .store-link {
+  .project .store-link {
     display: inline-block;
     background: var(--accent);
     color: #ffffff;
@@ -88,47 +102,67 @@
     font-weight: 600;
     padding: 12px 28px;
     border-radius: 999px;
-    margin-bottom: 36px;
+    margin: auto 0 12px;
   }
-  footer {
-    color: var(--muted);
-    font-size: 0.85rem;
+  .project .legal-links {
+    font-size: 0.8rem;
   }
-  footer a {
+  .project .legal-links a {
     color: var(--muted);
     text-decoration: underline;
   }
-  footer .dot-sep {
-    margin: 0 8px;
+  .project .legal-links .dot-sep {
+    margin: 0 6px;
   }
-  footer .developer {
-    margin-top: 16px;
+  @media (max-width: 680px) {
+    .projects {
+      grid-template-columns: 1fr;
+    }
+  }
+  footer {
+    text-align: center;
+    color: var(--muted);
+    font-size: 0.85rem;
+    margin-top: 40px;
     opacity: 0.7;
   }
 </style>
 </head>
 <body>
   <div class="container">
-    <h1>Cycle Day</h1>
-    <p class="tagline">A simple, private period &amp; cycle tracker for iOS.</p>
+    <header>
+      <h1>LionGeek017</h1>
+      <p class="tagline">iOS apps I build</p>
+    </header>
 
-    <div class="features">
-      <ul>
-        <li><span class="dot">&bull;</span> Track your cycle, symptoms, and predictions</li>
-        <li><span class="dot">&bull;</span> Get personalized insights based on your own patterns</li>
-        <li><span class="dot">&bull;</span> Share your cycle securely with a partner</li>
-        <li><span class="dot">&bull;</span> Export a report to share with your doctor</li>
-      </ul>
+    <div class="projects">
+
+      <!-- Проект: Cycle Day -->
+      <article class="project">
+        <h2>Cycle Day</h2>
+        <ul class="features">
+          <li><span class="dot">&bull;</span> Track your cycle, symptoms, and predictions</li>
+          <li><span class="dot">&bull;</span> Get personalized insights based on your own patterns</li>
+          <li><span class="dot">&bull;</span> Share your cycle securely with a partner</li>
+          <li><span class="dot">&bull;</span> Export a report to share with your doctor</li>
+        </ul>
+        <a class="store-link" href="https://apps.apple.com/app/id6760504784">Download on the App Store</a>
+        <div class="legal-links">
+          <a href="https://sites.google.com/view/cycleday/privacy-policy">Privacy Policy</a>
+          <span class="dot-sep">&middot;</span>
+          <a href="https://sites.google.com/view/cycleday/terms">Terms of Use</a>
+        </div>
+      </article>
+
+      <!--
+        Щоб додати новий проект — скопіювати блок <article class="project">...</article>
+        вище і заповнити: назву, 4 пункти .features, посилання store-link,
+        посилання privacy/terms. Блоки самі розкладаються по два в ряд.
+      -->
+
     </div>
 
-    <a class="store-link" href="https://apps.apple.com/app/id6760504784">Download on the App Store</a>
-
-    <footer>
-      <a href="https://sites.google.com/view/cycleday/privacy-policy">Privacy Policy</a>
-      <span class="dot-sep">&middot;</span>
-      <a href="https://sites.google.com/view/cycleday/terms">Terms of Use</a>
-      <div class="developer">LionGeek017 &mdash; iOS app developer</div>
-    </footer>
+    <footer>LionGeek017 &mdash; iOS app developer</footer>
   </div>
 </body>
 </html>
